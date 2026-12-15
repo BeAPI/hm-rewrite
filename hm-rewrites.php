@@ -2,7 +2,7 @@
 
 /*
 Plugin Name: HM Rewrite
-Version: 1.3.0
+Version: 2.0.0
 Author: Human Made Limited
 Author URI: http://hmn.md/
 */
