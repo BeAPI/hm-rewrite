@@ -1,5 +1,5 @@
 {
-	"name":"humanmade/hm-rewrite",
+	"name":"beapi/hm-rewrite",
 	"description":"HM_Rewrite is a wrapper for the WordPress WP Rewrite system. http://hmn.md/wordpress-rewrite-rules-hm-core-style/",
 	"type":"wordpress-muplugin",
 	"require":{

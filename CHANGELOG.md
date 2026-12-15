@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Composer package renamed from `humanmade/hm-rewrite` to `beapi/hm-rewrite`.
+  Projects must update their `require` entry.
+
 ## [1.3.0] - 2026-12-15
 
 ### Added
@@ -36,6 +43,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial tagged release.
 
+[Unreleased]: https://github.com/BeAPI/hm-rewrite/compare/1.3.0...HEAD
 [1.3.0]: https://github.com/BeAPI/hm-rewrite/compare/1.2.0...1.3.0
 [1.2.0]: https://github.com/BeAPI/hm-rewrite/compare/1.1.0...1.2.0
 [1.1.0]: https://github.com/BeAPI/hm-rewrite/compare/1.0.0...1.1.0
