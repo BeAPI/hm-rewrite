@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Composer package renamed from `humanmade/hm-rewrite` to `beapi/hm-rewrite`.
   Projects must update their `require` entry.
+- `beapi/hm-rewrite` replaces `humanmade/hm-rewrite`, so both cannot be
+  installed side by side when another dependency still requires the upstream package.
 
 ## [1.3.0] - 2026-12-15
 

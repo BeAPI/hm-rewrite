@@ -6,6 +6,9 @@
 		"php":">=5.2",
 		"composer/installers":"^1.0 || ^2.0"
 	},
+	"replace":{
+		"humanmade/hm-rewrite":"self.version"
+	},
 	"license":"GPL-2.0-or-later",
 	"authors":[
 		{
